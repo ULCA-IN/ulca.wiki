@@ -1,6 +1,6 @@
 
 ## Overview
-This document explains the code management strategy for the Anuvaad project. Git branching, release tagging, code checkin and general maintenance of the Anuvaad source code.
+This document explains the code management strategy for the ULCA project. Git branching, release tagging, code checkin and general maintenance of the ULCA source code.
 
 ## Getting Started
 Source code for ULCA can be found [here](https://github.com/ULCA-IN/ulca), ULCA follows the standard feature-master type of branching strategy for code maintenance. The releases happen through the master branch via release tags. 
