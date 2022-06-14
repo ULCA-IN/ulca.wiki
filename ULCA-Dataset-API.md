@@ -30,8 +30,6 @@ Jenkins: https://jenkins.ulcacontrib.org/job/ULCA/
 	Name  : Aravinth Bheemraj
 	Email : aravinth.bheemaraj@tarento.com 
 	Phone : 9843205014
-
-
 ### Team Email ID 
 	Name  : ULCA Dev
 	Email : ulca-dev@tarento.com
