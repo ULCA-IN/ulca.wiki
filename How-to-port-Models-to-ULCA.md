@@ -1,5 +1,3 @@
-# How to port Models to ULCA 
-
 ## Objective
 To document steps and processes involved in porting a model onto the ULCA platform. Models belonging to - Translation, ASR, OCR, TTS can be ported on ULCA provided the guidelines mentioned in this document are met.
 
