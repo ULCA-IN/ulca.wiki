@@ -24,6 +24,8 @@ ASR/TTS Dataset  | Consists of audio to text mapping
 ASR Unlabeled Dataset | These are raw ASR datasets without transcript value.
 OCR Dataset | Consists of image to text mapping
 Monolingual Dataset | Consists of sentences in a single language
+Transliteration Dataset  | Consists of same sentence pairs but in different languages
+Glossary Dataset  | Consists of domain-specific terms with accompanying definitions.
 
 #### Supported functionalities :
 * Submit a new dataset from the above mentioned types
@@ -42,6 +44,9 @@ Translation Model |  Model to translate a given sentence in one language into th
 ASR Model | Model to convert audio into respective transcript.
 TTS Model | Model to convert a text into respective audio.
 OCR Model | Model to convert a given image to text.
+Transliteration Model |  Model to transliterate a given sentence in one language into another script.
+Txt-Language detection Model | Model to detect the language of a given text. 
+
 
 #### Supported functionalities :
 * Submit any new model from the above mentioned types
@@ -88,6 +93,8 @@ ULCA system currently supports the following type of datasets :
 - ASR / TTS dataset
 - OCR dataset
 - Document Layout dataset
+- Transliteration dataset
+- Glossary datset
 
 ## Data and Params schema for parallel dataset
 - [ParallelDatasetParamsSchema schema](../../dataset-schema.yml#ParallelDatasetParamsSchema)
@@ -104,6 +111,14 @@ ULCA system currently supports the following type of datasets :
 ## Data and Params schema for ocr dataset
 - [DocumentOCRParamsSchema schema](../../dataset-schema.yml#DocumentOCRParamsSchema)
 - [DocumentOCRRowSchema schema](../../dataset-schema.yml#DocumentOCRRowSchema)
+
+## Data and Params schema for transliteration dataset
+- [TransliterationDatasetParamsSchema schema](../../dataset-schema.yml#TransliterationDatasetParamsSchema)
+- [TransliterationDatasetRowSchema schema](../../dataset-schema.yml#TransliterationDatasetRowSchema)
+
+## Data and Params schema for glossary dataset
+- [GlossaryDatasetParamsSchema schema](../../dataset-schema.yml#GlossaryDatasetParamsSchema)
+- [GlossaryDatasetRowSchema schema](../../dataset-schema.yml#GlossaryDatasetRowSchema)
 
 ## Representing a dataset `params`
 ULCA relies upon the submitter to explain their dataset, so that it can be beneficial to the large community, following some of the suggestions will surely benefit the community at large.
