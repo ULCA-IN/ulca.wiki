@@ -3,7 +3,7 @@ Universal Language Contribution APIs (ULCA) is an open-sourced scalable data pla
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-## Why ULCA?
+# Why ULCA?
 * Be the premier data and models repository for Indic language resources
 * Collect datasets for MT (Machine Translation), ASR (Automatic Speech Recognition) , TTS (Text To Speech), OCR (Optical Character Recognition) and various NLP tasks in standardized but extensible formats. Please refer to the Datasets section.
 * Collect extensive metadata related to dataset for various analysis
@@ -13,7 +13,7 @@ Universal Language Contribution APIs (ULCA) is an open-sourced scalable data pla
 * Perform various quality checks on the submitted datasets
 
 
-## Supported entities in ULCA
+# Supported entities in ULCA
 ### `Datasets`
 ULCA allows users to contribute various types of datasets including and not limited to the following :
 
@@ -62,23 +62,14 @@ As part of ULCA, qualified subject matter experts can submit the benchmarking da
 Submit any new model from the above mentioned types
 
 
-## Codebase & Deployment 
+# Codebase & Deployment 
 ULCA code base is published as an open-sourced project (MIT license) under the following repository :
 https://github.com/ULCA-IN/ulca 
 
-#### `Important links`
+# `Important links`
 * ULCA data/model contracts : https://github.com/ULCA-IN/ulca/tree/master/specs  
 * Sample usages : https://github.com/ULCA-IN/ulca/tree/master/specs/examples 
 * Test datasets : https://github.com/ULCA-IN/ulca/tree/master/ulca-test-datasets  
 
-
-| Service | Build Status |
-|---------| ----------- |
-|  Ingest  |  [![Build Status](https://jenkins.ulcacontrib.org/buildStatus/icon?job=ULCA%2Fstaging%2Fbuild-master%2Fdataset-ingest)](https://jenkins.ulcacontrib.org/job/ULCA/job/staging/job/build-master/job/dataset-ingest/) |
-| Publish | [![Build Status](https://jenkins.ulcacontrib.org/buildStatus/icon?job=ULCA%2Fstaging%2Fbuild-master%2Fpublish)](https://jenkins.ulcacontrib.org/job/ULCA/job/staging/job/build-master/job/publish/) |
-| User Management | [![Build Status](https://jenkins.ulcacontrib.org/buildStatus/icon?job=ULCA%2Fstaging%2Fbuild-master%2Fuser-management)](https://jenkins.ulcacontrib.org/job/ULCA/job/staging/job/build-master/job/user-management/) |
-| Validate | [![Build Status](https://jenkins.ulcacontrib.org/buildStatus/icon?job=ULCA%2Fstaging%2Fbuild-master%2Fvalidate)](https://jenkins.ulcacontrib.org/job/ULCA/job/staging/job/build-master/job/validate/) |
-
-
-## Overview and Demo Video
+# Overview and Demo Video
 [![ULCA Overview & Demo](https://img.youtube.com/vi/vyOOAViD6Sk/0.jpg)](https://youtu.be/vyOOAViD6Sk)
