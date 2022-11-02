@@ -14,7 +14,7 @@ Universal Language Contribution APIs (ULCA) is an open-sourced scalable data pla
 
 
 # Supported entities in ULCA
-### `Datasets`
+## `Datasets`
 ULCA allows users to contribute various types of datasets including and not limited to the following :
 
 Dataset Type  | Description
@@ -27,14 +27,14 @@ Monolingual Dataset | Consists of sentences in a single language
 Transliteration Dataset  | Consists of same sentence pairs but in different languages
 Glossary Dataset  | Consists of domain-specific terms with accompanying definitions.
 
-#### Supported functionalities :
+### Supported functionalities :
 * Submit a new dataset from the above mentioned types
 * Delete any of the submitted datasets.
 * Upload a newer version of the submitted dataset with more information. (Ex : v2 of PIB dataset)
 * Enhance the quality of the datasets submitted by others (Ex : add alignment score etc)
 
 
-### `Models`
+## `Models`
 Users can contribute various types of models 
 *(Note : ULCA doesn’t host the models, rather it refers to the inference endpoints specified by the contributors)*
 
@@ -48,17 +48,17 @@ Transliteration Model |  Model to transliterate a given sentence in one language
 Txt-Language detection Model | Model to detect the language of a given text. 
 
 
-#### Supported functionalities :
+### Supported functionalities :
 * Submit any new model from the above mentioned types
 * Inference support for the model
 * Run benchmarking for the submitted models
 * Publish a model for anyone to infer
 
 
-### `Benchmarking suite`
+## `Benchmarking suite`
 As part of ULCA, qualified subject matter experts can submit the benchmarking datasets, which can be used to evaluate various models. The process of benchmarking will be available for any submitted model.
 
-#### Supported functionalities :
+### Supported functionalities :
 Submit any new model from the above mentioned types
 
 
