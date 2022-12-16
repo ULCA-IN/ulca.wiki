@@ -51,5 +51,15 @@ gom | Goan | ISO 639-3
 awa | Awadhi | ISO 639-3
 hne | Chhattisgarhi | ISO 639-3
 mag | Magahi | ISO 639-3
+mwr | Marwari | ISO 639-3
+mag | Magahi | ISO 639-3
+sjp | Surjapuri | ISO 639-3
+anp | Angika | ISO 639-3
+gbm | Garhwali | ISO 639-3
+tcy | Tulu | ISO 639-3
+hlb | Halbi | ISO 639-3
+bih | Bihari | ISO 639-2/5
+anp | Angika | ISO 639-3
+bns | Bundeli | ISO 639-3
 unknown | Unknown | NA
 mixed | Mixed | NA
