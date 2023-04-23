@@ -18,7 +18,7 @@ Logging enabled to API hits.
 * A model can be submitted to be onboarded to ULCA via APIs which ULCA has exposed, these APIs are backed by RBAC, due to which the submitter must be a registered user on the ULCA platform.
 * Model submission can also be done via the ULCA portal, however the user has to be signed in for making any submission..
 * A JSON of this format - [Model JSON format](https://github.com/ULCA-IN/ulca/blob/master/specs/model-schema.yml) has to be created with all the necessary information regarding the model. The JSON file hence formed will be the input to ULCA.
-* Sample Model JSONs are available here - [Model JSON examples](https://github.com/ULCA-IN/ulca/tree/master/specs/examples/model)
+* Sample Model JSONs are available here - [Model JSON examples](https://github.com/ULCA-IN/ulca/tree/master/specs/examples/model). The steps to create such a file is briefly explained towards the end of this document. 
 * Once the Model is submitted, ULCA runs a series of validations on the submitted model, to see if the inference endpoint is reachable and also check if the request/response are aligned with the contract. If all the checks pass, Model will be accepted and will be live on ULCA for the consumption of all users.
 * The Model can be viewed in the ‘Model’ -> ‘My Contribution’ section of the App once you login. The same will also be visible on the ‘Explore Models’ screen of the App along with all other Models available on ULCA. 
 * On the ‘Explore Model’ page, please click on your Model card and verify the details. ULCA also provides a ‘Try Me’ option on Models for the users to try out the Model in real time, please verify if the Model is working fine through the ‘Try Model’ tab.
@@ -232,6 +232,10 @@ Sample usage :
 		"schema" : { DISCUSSED SEPERATELY }
 }
 ```
+
+### JSON Examples:
+
+Sample Model JSONs are available here - [Model JSON examples](https://github.com/ULCA-IN/ulca/tree/master/specs/examples/model)
 
 ## Useful References
 `Demo videos:` https://www.youtube.com/watch?v=6MS--C3V6Fw&list=PLLMnmzzUOBiKvAX9Kc23YjqEDjHT5FYJg
