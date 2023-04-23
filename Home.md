@@ -46,7 +46,7 @@ TTS Model | Model to convert a text into respective audio.
 OCR Model | Model to convert a given image to text.
 NER Model | Model to recognize named entities from a given sentence.
 Transliteration Model |  Model to transliterate a given sentence in one language into another script.
-Txtual language detection Model | Model to detect the language of a given text. 
+Textual language detection Model | Model to detect the language of a given text. 
 
 
 
