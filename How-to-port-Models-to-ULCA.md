@@ -34,6 +34,204 @@ Logging enabled to API hits.
 * The old Model that's unpublished will remain dormant in the system, The new one will be live on the Leader Board.
 
 
+## Supported Model Types
+ULCA system currently supports the following type of Models :
+- translation
+- transliteration
+- tts
+- asr
+- document-layout
+- ocr
+- glossary
+- ner
+- txt-lang-detection
+
+
+
+## Creating a model json file 
+ULCA relies upon the submitter to explain their model, so that it can be beneficial to the large community, following some of the suggestions will surely benefit the community at large.
+ 
+submitted `json` file should contain the discussed attributes.
+ 
+Model should have the following mandatory attributes, we will cover each of them individually. Please note the mandatory attributes and values assigned to these attributes are _strictly_ enforced.
+- name
+- version
+- description
+- task
+- languages
+- license
+- domain
+- submitter
+- inferenceEndPoint
+- trainingDataset
+
+Following are the optional attributes :
+- refUrl
+
+### name
+This defines the name of the model that will be displayed in ulca  
+>
+Sample usage :
+```json
+
+ "name" : "Ai4Bharat English Named Entity Recognition"
+
+```
+### version
+This defines the version of the model that will be displayed in ulca  
+>
+Sample usage :
+```json
+
+ "version": "v1.0"
+
+```
+
+### description
+This defines the description of the model that will be displayed in ulca . The parameter can contain a brief description about model, its goal or basically something sweet about it
+>
+Sample usage :
+```json
+
+"description": "Ai4Bharat model to detect named entities from provided english text"
+
+```
+
+### task
+This defines the type of task the model is intented to perform  [taskType](../../common-schemas.yml#DatasetType)
+>
+Sample usage :
+```json
+
+ "task": { "type" : "ner" }
+
+```
+
+### languages
+It is important to convey what language the model can handle. The structure of `languages` attributes should be followed. Same parameter can be used to define a single language or a language pair. Let's look at the following example where the `languages` defines a translation model that typically has a language pair where `sourceLanguage` is `English` and `targetLanguage` is `Bengali`. The defined language code are per ISO 639-1 & 639-2 and can be referred in [LanguagePair](../../common-schemas.yml#LanguagePair)
+
+```json
+"languages" :
+[{
+   "sourceLanguage": "en",
+   "targetLanguage": "bn"
+}]
+```
+Monolingual, ASR/TTS, OCR, NER dataset typically uses a single language and the following example can be used to define the `languages` attribute.
+
+```json
+"languages" :
+[{
+   "sourceLanguage": "en",
+}]
+```
+
+### domain
+This attribute defines that `relevant business area or domain` under which model is specialised. ULCA _ONLY_ accepts  one values that are defined under [Domain schema](../../common-schemas.yml#Domain).
+>
+Sample usage :
+ - domain specifically for `legal` domain
+
+```json
+ "domain": "legal"
+```
+dataset meant for `news` domain
+```json
+ "domain": "news"
+```
+
+### license
+This attribute is bit straight forward, dataset submitter should choose on from available [License](../../common-schemas.yml#License).
+
+Sample usage:
+```json
+  "license": "cc-by-4.0"
+```
+
+
+### submitter
+The attribute holds the description of the user who submitted the dataset as well as the team members who are part of the project, we suggest acknowledging all team members how small the contribution could be. Typically it should describe the project or team's goal. 
+>
+Sample usage : 
+ 
+```json
+      "submitter":
+		{
+            "name": "Project Anuvaad",
+            "aboutMe": "Open source project run by ekStep foundation, part of Sunbird project"
+        },
+        "team": [
+            {
+                "name": "Ajitesh Sharma",
+                "aboutMe": "NLP team lead at Project Anuvaad"
+            },
+            {
+                "name": "Vishal Mauli",
+                "aboutMe": "Backend team lead at Project Anuvaad"
+            },
+            {
+                "name": "Aravinth Bheemraj",
+                "aboutMe": "Data engineering team lead at Project Anuvaad"
+            },
+            {
+                "name": "Rimpa Mondal",
+                "aboutMe": "Freelancer Bengali translator at Project Anuvaad"
+            }
+        ]
+```
+### trainingDataset
+The attribute holds the description of the dataset used to train and finetune the model. It can have two sub attributes, namely `datasetId`( optional)  and `description`( mandatory)
+>
+Sample usage : 
+ 
+```json
+ "trainingDataset": {
+      "datasetId": "2398749282",
+      "description": "trained on the general datasets from ULCA"
+   }
+```
+### inferenceEndPoint
+The attribute holds the model specific core information and endpoint details to  send request and recieve response from it. These are model andpoint  specific content. It has multiple sub parameters, which are discussed below
+>
+#### callbackUrl
+This sub attribute is a `required` field. It holds the url to be hit to access the model response. 
+>
+Sample usage : 
+ 
+```json
+"callbackUrl" : "https://developers.ulca.org/aai4b-ner-inference/v0/ner"
+```
+##### inferenceApiKey
+This sub attribute is an `optional` field. Its is to be filled in only if the specified callbackUrl requires an api-key authentication. The sub attribut by itself contains furthur sub attributes, which are **`name`** and **`value`** . name is for the header name ( by default it will be `apiKey` ) and value wis where we specify the corresponding api key to access the endpoint.
+>
+Sample usage : 
+ 
+```json
+"inferenceApiKey":
+        {
+            "name" : "apiKey",
+            "value" : "xx019858-b354-4e24-8e92-a7a4b320cxx0"
+        }
+```
+##### schema
+This is a required field and it differs wrt model type. since it differs widely with different models, we will discuss it on a seperate thread.
+
+The final inferenceEndPoint will look like this : 
+
+Sample usage : 
+ 
+```json
+"inferenceEndPoint": 
+{
+       "callbackUrl": "https://ner-api.ai4bharat.org/inference_authenticated",
+       "inferenceApiKey":
+        {
+            "name" : "apiKey",
+            "value" : "INSERT-API-KEY-HERE"
+        }
+		"schema" : { DISCUSSED SEPERATELY }
+}
+```
 
 ## Useful References
 `Demo videos:` https://www.youtube.com/watch?v=6MS--C3V6Fw&list=PLLMnmzzUOBiKvAX9Kc23YjqEDjHT5FYJg
